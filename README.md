@@ -77,9 +77,9 @@ Total costs: 178€
 <br />
 
 <h4>Running the JavaFX .jar on PI</h4>
-<p>Starting a JavaFX Application on a RaspberryPi isn't that easy, since Oracle removed JFX from their ARM install. <br />
-<b>Problem</b>: Installing Java ARM and getting JavaFX seperately <br />
-<b>Solution</b>: Installing the latest Oracle Java ARM version, removing all the other Java installations (making sure the now installed one is used). Downloading the "JavaFX Embedded SDK" here: http://gluonhq.com/labs/javafxports/downloads/ and extracting the parts in the corresponding folders of the oracle Java version.</p>
+<p>Starting a JavaFX Application on a RaspberryPi with Java 21 is now much simpler than with Java 8. <br />
+<b>Note</b>: Modern Java distributions (Java 11+) for ARM include JavaFX support built-in <br />
+<b>Solution</b>: Install Java 21 for ARM (available from various distributions like Azul Zulu, BellSoft Liberica, or Oracle). The complex manual JavaFX Embedded SDK installation process that was required for Java 8 is no longer necessary.</p>
 
 <br />
 
