@@ -56,7 +56,7 @@
                                     <Label prefHeight="17.0" prefWidth="75.0" text="Tools:" />
                                     <VBox prefHeight="127.0" prefWidth="260.0" spacing="5.0">
                                        <children>
-                                          <Label text="- Java 8" />
+                                          <Label text="- Java 21" />
                                           <Label text="- JavaFX" />
                                           <Label text="- JavaFX-SceneBuilder" />
                                           <Label text="- Google's GSON-Libary" />
